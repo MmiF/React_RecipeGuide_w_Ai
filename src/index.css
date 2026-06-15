@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+/*General styling*/
+
+@layer base {
+  body {
+    font-family: /*Inter*/ sans-serif;
+  }
+}
+
+@layer utilities {
+  @keyframes wingy {
+    20% {
+      transform: rotateZ(12deg);
+    }
+
+    50% {
+      transform: rotateZ(-10deg);
+    }
+
+    90% {
+      transform: rotateZ(0deg);
+    }
+    100% {
+      transform: rotateZ(0deg);
+    }
+  }
+}

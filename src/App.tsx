@@ -1,5 +1,5 @@
-import Header from "./components/Header.jsx";
-import Main from "./components/Main.jsx";
+import Header from "./components/Header.js";
+import Main from "./components/body.js";
 
 function App() {
   return (

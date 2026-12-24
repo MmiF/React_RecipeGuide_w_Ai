@@ -18,9 +18,9 @@ export async function getApiRes(ingredients: string[]): Promise<DishesType> {
     method: "POST",
     headers: { "Content-Type": "application/json" },
     body: JSON.stringify({
-      model: "llama3.2:latest",
+      model: "qwen2.5:latest",
       prompt: `Return one JSON object with a key called dishes containing an array of one dish name that can be made from 
-      ${ingredients}.`,
+      ${ingredients}. if any of the ${ingredients} are not suitable for cooking only return the "ingredients are not suitable for cooking" message.`,
       stream: false,
       format: "json",
     }),

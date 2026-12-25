@@ -1,20 +1,20 @@
-// ---------------------------------------------------------- Hooks & Img
+// ---------------------------------------------------------------- Hooks & Img
 import chef from "../assets/chef-RB.png";
 import { useState } from "react";
 
-// ---------------------------------------------------------- Main FC
+// ---------------------------------------------------------------- Main FC
 export default function Header() {
-  const [isTriggered, setIsTriggered] = useState<boolean>(false);
+  const [isIconAnimate, setIsIconAnimate] = useState<boolean>(false);
 
   // ----- Chef icon animate when its container gets hover
   const handleIconShake = () => {
-    setIsTriggered((prevVal) => (prevVal = true));
+    setIsIconAnimate(true);
   };
 
   // ----- Clean chef icon animation when pointer leaves its container
   const cleanAnimation = async () => {
     await new Promise((resolve) => setTimeout(resolve, 1000));
-    setIsTriggered((prevVal) => (prevVal = false));
+    setIsIconAnimate(false);
   };
 
   return (
@@ -32,7 +32,7 @@ export default function Header() {
           </div>
           <div className="w-8 -order-1">
             <img
-              className={`${isTriggered ? `animate-[wingy_1s_ease-in-out_1]` : ``} w-full`}
+              className={`${isIconAnimate ? `animate-[wingy_1s_ease-in-out_1]` : ``} w-full`}
               src={chef}
               alt="chef Icon."
             />

@@ -1,11 +1,11 @@
 import Header from "./components/Header";
-import Main from "./components/body";
+import MainBody from "./components/MainBody";
 
 function App() {
   return (
     <>
       <Header />
-      <Main />
+      <MainBody />
     </>
   );
 }

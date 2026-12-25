@@ -2,7 +2,7 @@ import { useState } from "react";
 //
 import IngredientList from "./IngredientList.js";
 
-export default function Main() {
+export default function MainBody() {
   const [ingredients, setIngredients] = useState([
     "all the main spices",
     "pasta",
